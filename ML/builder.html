@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Builder — Maya Letona</title>
+  <meta name="description" content="Maya Letona's software and security experience, and projects that bring data and engineering to wrestling.">
+  <meta property="og:title" content="Builder — Maya Letona">
+  <meta property="og:description" content="Building pathways for women in sport.">
+  <meta property="og:image" content="assets/img/site/college.jpg">
+  <link rel="icon" href="assets/img/site/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html">Maya Letona</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul id="nav-links">
+      <li><a href="coach.html">Coach</a></li>
+      <li><a href="advocate.html">Advocate</a></li>
+      <li><a href="builder.html" aria-current="page">Builder</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow reveal">03 — Builder</p>
+      <h1 class="display reveal">Engineering for the<br><i>sport</i> I know.</h1>
+      <p class="lede reveal" style="margin-top:32px">Columbia graduate with professional experience in cybersecurity and a habit of building software for problems I see firsthand, most of them in wrestling.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap split">
+      <div><p class="eyebrow reveal">Background</p></div>
+      <div>
+        <p class="quote reveal">Elite sport taught me to perform under pressure and read an opponent. Security work asks for the same thing.</p>
+        <p class="soft reveal" style="margin-top:28px">Professionally, I've worked in cybersecurity on detection and response: triaging alerts, investigating suspicious activity and helping protect sensitive data. On my own time I build full-stack tools for coaches and athletes, from data pipelines to a full scouting and season-planning platform.</p>
+        <ul class="list reveal" style="margin-top:40px">
+          <li><span>Security</span><span class="tag">Detection and response, incident triage, data security, row-level security</span></li>
+          <li><span>Languages</span><span class="tag">TypeScript, JavaScript, SQL</span></li>
+          <li><span>Web and mobile</span><span class="tag">Next.js, React, React Native, Tailwind</span></li>
+          <li><span>Data and infrastructure</span><span class="tag">PostgreSQL, Supabase, Node.js, Puppeteer, GitHub Actions</span></li>
+          <li><span>Design</span><span class="tag">UI and UX research, wireframing, Figma</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow reveal">Selected work</p>
+      <h2 class="reveal" style="margin-bottom:48px">Projects</h2>
+      <div class="cards">
+        <article class="card feature reveal">
+          <span class="kicker">Flagship · SaaS platform</span>
+          <h3>Combat Systems</h3>
+          <div class="stack"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>Tailwind</span></div>
+          <p>A platform for combat sports coaches covering athlete scouting, tournaments, season and practice planning, analytics and a drill library. Built with multi-tenant data isolation using PostgreSQL row-level security, plus a documented security-hardening and RLS audit process.</p>
+          <div class="links"><a href="https://combat-sys.com" target="_blank" rel="noopener"><span class="arrow">Visit site</span></a></div>
+        </article>
+        <article class="card reveal">
+          <span class="kicker">Data engineering · CI/CD</span>
+          <h3>USAW Women's Wrestling Data Pipeline</h3>
+          <div class="stack"><span>Node.js</span><span>Puppeteer</span><span>Supabase</span><span>GitHub Actions</span></div>
+          <p>An automated ETL pipeline that discovers new women's tournaments, scrapes bracket results, normalizes them into athlete-centric records and loads them with idempotent upserts. It runs weekly in CI, with secrets kept out of the repo.</p>
+          <div class="links"><a href="https://github.com/MayaELetona/usaw-bracketing-scrape" target="_blank" rel="noopener"><span class="arrow">GitHub</span></a></div>
+        </article>
+        <article class="card reveal">
+          <span class="kicker">Automation · Coaching tool</span>
+          <h3>flo-stats</h3>
+          <div class="stack"><span>Node.js</span><span>Excel export</span></div>
+          <p>A command-line tool that pulls a team's women's results from FloWrestling events into a single Excel workbook, so a coaching staff can review a weekend of competition in minutes instead of hours.</p>
+        </article>
+        <article class="card reveal">
+          <span class="kicker">Mobile · UI and UX</span>
+          <h3>Keikaku</h3>
+          <div class="stack"><span>React Native</span><span>User research</span><span>Figma</span></div>
+          <p>Practice and periodization planning for wrestling teams, so athletes always know the plan and coaches know who's coming. Rebuilt in a second version after user testing with athletes and coaches.</p>
+          <div class="links">
+            <a href="portfolio-pages/keikaku-v2.html"><span class="arrow">Case study</span></a>
+            <a href="https://github.com/MayaELetona/wr-app" target="_blank" rel="noopener"><span class="arrow">GitHub</span></a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="kicker">Mobile · Team project</span>
+          <h3>MoodMates</h3>
+          <div class="stack"><span>React Native</span><span>UI design</span></div>
+          <p>A mood-aware social app that matches hangouts to your social battery. Built with a team for an advanced UI design course at Columbia.</p>
+          <div class="links">
+            <a href="portfolio-pages/moodmates.html"><span class="arrow">Case study</span></a>
+            <a href="https://github.com/MayaELetona/MoodMates" target="_blank" rel="noopener"><span class="arrow">GitHub</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="muted reveal" style="margin-top:28px;font-size:14px">More: <a href="portfolio-pages/noodlemaps.html">NoodleMaps</a> · <a href="https://github.com/MayaELetona" target="_blank" rel="noopener">GitHub profile</a></p>
+    </div>
+  </section>
+</main>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="eyebrow reveal">Contact</p>
+    <h2 class="reveal">Let's build the <i>next</i> pathway.</h2>
+    <p class="lede reveal">Clinics, speaking, panels, writing and collaborations. I'd love to hear what you're working on.</p>
+    <div class="btns reveal">
+      <!-- TODO: replace with your public contact email -->
+      <a class="btn" href="mailto:hello@example.com">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/maya-letona/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.instagram.com/maya.letona/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@vidalucha" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.linkedin.com/in/maya-letona/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/MayaELetona" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="base"><span>© <span id="yr">2026</span> Maya Letona</span><span>New York City</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
