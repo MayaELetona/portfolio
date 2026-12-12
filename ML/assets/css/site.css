@@ -116,9 +116,11 @@ a:hover .arrow::after, .arrow:hover::after { transform: translateX(6px); }
 
 /* Marquee */
 .marquee { overflow: hidden; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 16px 0; }
-.marquee-track { display: flex; width: max-content; animation: marquee 48s linear infinite; }
+.marquee-track { display: flex; width: max-content; animation: marquee 70s linear infinite; }
 .marquee span { font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--soft); white-space: nowrap; padding-right: 48px; }
 .marquee span::after { content: "·"; padding-left: 48px; color: var(--rule); font-style: normal; }
+.marquee .by { font-family: var(--sans); font-style: normal; font-weight: 400; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--mute); margin-left: 16px; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* Timeline */
