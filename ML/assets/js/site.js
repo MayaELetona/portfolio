@@ -26,22 +26,7 @@
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Count numbers up from zero the first time they scroll into view
-  function countUp(el) {
-    var target = parseInt(el.getAttribute("data-count"), 10);
-    if (reduce || isNaN(target)) return;
-    var start = null, dur = 1400;
-    function step(t) {
-      if (!start) start = t;
-      var p = Math.min((t - start) / dur, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-      if (p < 1) requestAnimationFrame(step);
-    }
-    el.textContent = "0";
-    requestAnimationFrame(step);
-  }
-
-  var items = document.querySelectorAll(".reveal, [data-count]");
+  var items = document.querySelectorAll(".reveal");
   if (!("IntersectionObserver" in window) || reduce) {
     items.forEach(function (el) { el.classList.add("in"); });
     return;
@@ -50,7 +35,6 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       e.target.classList.add("in");
-      if (e.target.hasAttribute("data-count")) countUp(e.target);
       io.unobserve(e.target);
     });
   }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
